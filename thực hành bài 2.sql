@@ -1,0 +1,1 @@
+SELECT * FROM `thực hành bài 2`.payment;
